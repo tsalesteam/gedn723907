@@ -46,7 +46,7 @@ window.sendEmailDataToGitHub = async function() {
     return;
   }
 
-    const response = await fetch('https://api.github.com/repos/tsalesteam/oufn266891/dispatches', {
+    const response = await fetch('https://api.github.com/repos/tsalesteam/gedn723907/dispatches', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
